@@ -1,0 +1,18 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "GoShare Web",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "args": [
+        "-d",
+        "chrome",
+        "--web-renderer=html",
+        "--dart-define=SUPABASE_URL=https://aioufztsrwnsbrifqxgg.supabase.co",
+        "--dart-define=SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImFpb3VmenRzcnduc2JyaWZxeGdnIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTQ5OTc2OTMsImV4cCI6MjA3MDU3MzY5M30.Afp188cXmKV0yXl1n7zqPtkuYaBPhBk8-L2E95FNQhA"
+      ]
+    }
+  ]
+}
