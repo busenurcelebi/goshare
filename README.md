@@ -1,16 +1,21 @@
-# goshare
+# GoShare — Güvenli ve Akıllı Yolculuk Paylaşım Uygulaması
 
-A new Flutter project.
+GoShare, Flutter ile geliştirilen ve Supabase altyapısı kullanan bir yolculuk paylaşım (ride-sharing) mobil uygulamasıdır. Uygulama; kimlik doğrulama, ilan oluşturma/listeleme, katılım yönetimi ve ilan bazlı mesajlaşma özelliklerini içerir.
 
-## Getting Started
+## Özellikler
+- Kullanıcı kayıt / giriş (Supabase Auth)
+- İlan (yolculuk) oluşturma, düzenleme, listeleme
+- İlana katılım ve kontenjan (kapasite) kontrolü
+- İlan bazlı sohbet / mesajlaşma
+- Profil görüntüleme ve güncelleme
+- Şehir / ilçe seçim desteği
 
-This project is a starting point for a Flutter application.
+## Teknoloji Yığını
+- Flutter (Dart)
+- Supabase (Auth + PostgreSQL + Realtime)
+- PostgreSQL
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Kurulum ve Çalıştırma
+```bash
+flutter pub get
+flutter run
